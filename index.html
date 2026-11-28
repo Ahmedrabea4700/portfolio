@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أحمد ربيع — مونتير ومنتج فيديو بالذكاء الاصطناعي</title>
+<meta name="description" content="أحمد ربيع: مونتير ومنتج فيديو بالذكاء الاصطناعي وطالب هندسة اتصالات. مونتاج، أنيميشن، مشاهد سينمائية بالذكاء الاصطناعي، سيناريو وتعليق صوتي، دبلجة، وتصميم.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="أحمد ربيع — مونتير ومنتج فيديو بالذكاء الاصطناعي">
+<meta property="og:description" content="الفيديو من الفكرة للنسخة النهائية: سيناريو، مشاهد بالذكاء الاصطناعي، تعليق صوتي، دبلجة، ومونتاج.">
+<meta property="og:image" content="shot-120.jpg">
+<meta name="theme-color" content="#070A14">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Tajawal:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23FF7A45'/%3E%3Cstop offset='1' stop-color='%238E6BFF'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='44' font-family='Arial' font-size='30' font-weight='bold' text-anchor='middle' fill='%23070A14'%3EAR%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#070A14; --ink2:#0B1020; --card:rgba(255,255,255,.045); --line:rgba(255,255,255,.095);
+  --text:#F3EDE4; --muted:#A7AFC6; --ember:#FF7A45; --gold:#F7B84B; --violet:#8E6BFF;
+  --teal:#2ED3B4; --rose:#FF5C8A; --sky:#4EA8FF; --r:22px; --max:1140px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--text);line-height:1.75;overflow-x:hidden;
+  font-family:"IBM Plex Sans Arabic",system-ui,"Segoe UI",Tahoma,sans-serif;font-weight:400;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(900px 600px at 85% -5%,rgba(142,107,255,.20),transparent 65%),
+    radial-gradient(800px 520px at 5% 12%,rgba(255,122,69,.15),transparent 62%),
+    radial-gradient(700px 500px at 50% 100%,rgba(46,211,180,.08),transparent 65%),
+    linear-gradient(180deg,#070A14,#080C18 55%,#060911)}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:Tajawal,"IBM Plex Sans Arabic",sans-serif;line-height:1.28;margin:0;font-weight:800;letter-spacing:-.2px}
+p{margin:0}
+.wrap{width:min(100% - 36px,var(--max));margin-inline:auto}
+.rule{height:1px;border:0;background:linear-gradient(90deg,transparent,var(--line) 20%,var(--line) 80%,transparent);margin:0}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:60;background:rgba(7,10,20,.72);backdrop-filter:blur(16px) saturate(140%);
+  -webkit-backdrop-filter:blur(16px) saturate(140%);border-bottom:1px solid rgba(255,255,255,.07)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:66px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px}
+.mark{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-family:Tajawal;font-weight:800;
+  font-size:14px;color:#0A0C14;background:linear-gradient(135deg,var(--gold),var(--ember) 55%,var(--violet));letter-spacing:.5px}
+.brand small{display:block;font-size:11px;color:var(--muted);font-weight:400;line-height:1.2}
+.nav-links{display:none;gap:24px;font-size:14px;color:#C4CADB}
+.nav-links a{padding:6px 0;position:relative;transition:color .2s}
+.nav-links a:hover{color:#fff}
+.nav-links a::after{content:"";position:absolute;inset-inline:0;bottom:0;height:1.5px;background:linear-gradient(90deg,var(--ember),var(--violet));
+  transform:scaleX(0);transform-origin:right;transition:transform .25s}
+.nav-links a:hover::after{transform:scaleX(1)}
+.nav-cta{padding:9px 16px;border-radius:999px;font-size:13.5px;font-weight:600;color:#0A0C14;
+  background:linear-gradient(135deg,var(--gold),var(--ember));white-space:nowrap;box-shadow:0 10px 24px -12px rgba(255,122,69,.8)}
+@media(min-width:940px){.nav-links{display:flex}}
+
+/* hero */
+.hero{position:relative;padding:52px 0 8px;overflow:hidden}
+.hero-grid{display:grid;gap:38px}
+@media(min-width:980px){.hero-grid{grid-template-columns:1.02fr .98fr;align-items:center;gap:54px;padding:34px 0 10px}}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;color:#F7C97E;
+  border:1px solid rgba(247,184,75,.28);background:rgba(247,184,75,.075);padding:6px 13px;border-radius:999px}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 3px rgba(46,211,180,.18)}
+h1{font-size:clamp(40px,9vw,66px);margin-top:16px}
+.grad{background:linear-gradient(100deg,var(--gold) 5%,var(--ember) 45%,var(--violet) 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-sub{font-family:"IBM Plex Sans Arabic";font-weight:500;font-size:clamp(16px,3.6vw,21px);color:#EAE4D9;margin-top:12px;line-height:1.65}
+.lead{color:var(--muted);font-size:15px;margin-top:14px;max-width:54ch}
+.btns{display:flex;flex-wrap:wrap;gap:11px;margin-top:26px}
+.btn{padding:13px 22px;border-radius:14px;font-weight:600;font-size:14.5px;display:inline-flex;gap:9px;align-items:center;
+  transition:transform .22s,box-shadow .22s,background .22s;border:1px solid transparent}
+.btn svg{width:17px;height:17px;flex:none}
+.btn-primary{color:#fff;background:linear-gradient(135deg,var(--ember),var(--rose));box-shadow:0 16px 34px -16px rgba(255,92,138,.85)}
+.btn-ghost{border-color:var(--line);background:rgba(255,255,255,.035);color:#EDE7DC}
+.btn:hover{transform:translateY(-2px)}
+.btn-ghost:hover{background:rgba(255,255,255,.07)}
+.hero-art{position:relative}
+.hero-art .frame{position:relative;border-radius:26px;overflow:hidden;border:1px solid rgba(255,255,255,.13);
+  box-shadow:0 44px 90px -34px rgba(0,0,0,.95),0 0 0 1px rgba(255,255,255,.03) inset}
+.hero-art .frame img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.hero-art .frame::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,10,20,0) 45%,rgba(7,10,20,.72))}
+.hero-art .badge{position:absolute;bottom:14px;inset-inline-start:14px;z-index:2;display:flex;align-items:center;gap:8px;
+  background:rgba(7,10,20,.66);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.12);border-radius:12px;
+  padding:8px 12px;font-size:12px;color:#EDE7DC}
+.hero-art .badge b{color:var(--gold);font-weight:600}
+.glow{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;pointer-events:none;z-index:-1}
+.g1{width:240px;height:240px;background:rgba(142,107,255,.5);top:-40px;inset-inline-end:-60px}
+.g2{width:200px;height:200px;background:rgba(255,122,69,.42);bottom:-50px;inset-inline-start:-40px}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:34px}
+@media(min-width:620px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;position:relative;overflow:hidden}
+.stat::before{content:"";position:absolute;inset-block-start:0;inset-inline:0;height:2px;background:linear-gradient(90deg,var(--a,var(--ember)),transparent)}
+.stat b{display:block;font-family:Tajawal;font-size:22px;font-weight:800;line-height:1.3;color:#fff}
+.stat span{font-size:11.5px;color:var(--muted);display:block;margin-top:2px}
+
+/* sections */
+section{padding:54px 0;scroll-margin-top:84px}
+#top{scroll-margin-top:96px}
+.sec-head{margin-bottom:26px;max-width:70ch}
+.kicker{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--ember);margin-bottom:8px}
+.sec-title{font-size:clamp(26px,5.4vw,38px)}
+.sec-title em{font-style:normal;color:var(--muted);font-weight:500;font-family:"IBM Plex Sans Arabic";font-size:.72em}
+.sec-desc{color:var(--muted);font-size:14.5px;margin-top:10px}
+
+/* about */
+.about{display:grid;gap:22px}
+@media(min-width:900px){.about{grid-template-columns:1.25fr .75fr;gap:34px;align-items:start}}
+.about p{color:#CFD4E2;font-size:15px;margin-bottom:14px}
+.about p:last-child{margin-bottom:0}
+.facts{background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.015));border:1px solid var(--line);border-radius:20px;padding:18px 20px}
+.facts h4{font-size:13px;color:var(--muted);font-weight:600;font-family:"IBM Plex Sans Arabic";margin-bottom:10px}
+.fact{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed rgba(255,255,255,.075);font-size:13.5px}
+.fact:last-child{border-bottom:0}
+.fact span{color:var(--muted)}
+.fact b{font-weight:600;text-align:end}
+
+/* cards */
+.grid{display:grid;gap:12px}
+@media(min-width:700px){.grid-2{grid-template-columns:repeat(2,1fr)}.grid-3{grid-template-columns:repeat(3,1fr)}}
+.card{position:relative;overflow:hidden;background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.018));
+  border:1px solid var(--line);border-radius:var(--r);padding:20px;transition:transform .28s,border-color .28s}
+.card::before{content:"";position:absolute;inset-block-start:0;inset-inline:0;height:2px;background:linear-gradient(90deg,var(--a,var(--ember)),transparent 75%)}
+.card:hover{transform:translateY(-3px);border-color:rgba(255,255,255,.2)}
+.ico{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;margin-bottom:13px;
+  background:rgba(255,255,255,.055);color:var(--a,var(--ember));border:1px solid rgba(255,255,255,.07)}
+.ico svg{width:20px;height:20px}
+.card h3{font-size:16.5px;margin-bottom:6px}
+.card p{color:var(--muted);font-size:13.5px;line-height:1.7}
+
+/* gallery */
+.gallery{display:grid;gap:12px}
+@media(min-width:860px){.gallery{grid-template-columns:1.4fr .6fr;align-items:start}}
+.feature{position:relative;border-radius:24px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 70px -40px #000}
+.feature img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .6s}
+.feature:hover img{transform:scale(1.03)}
+.feature figcaption{position:absolute;inset-inline:0;bottom:0;padding:26px 18px 14px;font-size:12.5px;color:#E8E2D7;
+  background:linear-gradient(180deg,transparent,rgba(7,10,20,.85))}
+.thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(min-width:860px){.thumbs{grid-template-columns:1fr}}
+.thumb{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.thumb img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.thumb figcaption{position:absolute;inset-inline:0;bottom:0;padding:18px 10px 8px;font-size:11px;line-height:1.45;color:#E4DED3;
+  background:linear-gradient(180deg,transparent,rgba(7,10,20,.9))}
+.note{font-size:12.5px;color:#8E97AF;margin-top:12px}
+
+/* timeline */
+.tl{border-inline-start:1px solid var(--line);margin-inline-start:7px;padding-inline-start:0}
+.tl-item{position:relative;padding:0 22px 26px 0;padding-inline-start:22px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{content:"";position:absolute;inset-inline-start:-5px;top:7px;width:9px;height:9px;border-radius:50%;
+  background:var(--a,var(--ember));box-shadow:0 0 0 4px rgba(255,255,255,.05)}
+.tl-item .meta{font-size:12px;color:var(--gold);font-weight:600;margin-bottom:3px}
+.tl-item h3{font-size:16.5px}
+.tl-item .org{font-size:12.5px;color:var(--muted);margin-top:2px}
+.tl-item p{color:var(--muted);font-size:13.5px;margin-top:7px}
+.tl-item ul{margin:8px 0 0;padding-inline-start:17px;color:var(--muted);font-size:13.5px}
+.tl-item li{margin-bottom:4px}
+
+/* chips */
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.chip{font-size:12.5px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.03);color:#D9DEE9}
+.skillbox h4{font-family:"IBM Plex Sans Arabic";font-size:13.5px;font-weight:600;color:#fff;margin-bottom:2px}
+.skillbox .sub{font-size:11.5px;color:var(--muted)}
+
+/* contact */
+.contact{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:26px;padding:26px;
+  background:
+    radial-gradient(120% 150% at 12% 0%,rgba(142,107,255,.24),transparent 58%),
+    radial-gradient(110% 130% at 92% 16%,rgba(255,122,69,.22),transparent 55%),
+    rgba(255,255,255,.028)}
+@media(min-width:820px){.contact{display:grid;grid-template-columns:1fr 1fr;gap:30px;padding:34px;align-items:center}}
+.contact h2{font-size:clamp(24px,4.6vw,32px)}
+.contact .sec-desc{max-width:40ch}
+.cline{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px dashed rgba(255,255,255,.1);font-size:14px}
+.cline:last-child{border-bottom:0}
+.cline .ico{margin:0;width:36px;height:36px;border-radius:10px;flex:none}
+.cline small{display:block;font-size:11.5px;color:var(--muted)}
+.cline bdi{font-weight:500}
+.price{font-size:13px;color:var(--muted);margin-top:14px;padding:12px 14px;border:1px solid rgba(255,255,255,.08);border-radius:12px;background:rgba(0,0,0,.18)}
+
+/* english */
+.en{direction:ltr;text-align:left;font-family:Inter,"IBM Plex Sans Arabic",sans-serif}
+.en .sec-title{letter-spacing:-.5px}
+.en .card p,.en .sec-desc{font-family:Inter,sans-serif}
+.en ul{margin:12px 0 0;padding-inline-start:18px;color:var(--muted);font-size:13.5px;line-height:1.9}
+
+footer{border-top:1px solid rgba(255,255,255,.07);padding:26px 0 34px;margin-top:20px}
+.foot{display:flex;flex-direction:column;gap:10px;font-size:12.5px;color:#7F879D}
+@media(min-width:700px){.foot{flex-direction:row;justify-content:space-between;align-items:center}}
+.foot a{color:#B9C0D2}
+.foot a:hover{color:#fff}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top">
+      <span class="mark">AR</span>
+      <span>أحمد ربيع<small>مونتير ومنتج فيديو</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#about">نبذة</a>
+      <a href="#work">أعمال</a>
+      <a href="#services">خدمات</a>
+      <a href="#experience">خبرات</a>
+      <a href="#skills">مهارات</a>
+      <a href="#en">English</a>
+    </nav>
+    <a class="nav-cta" href="#contact">تواصل معايا</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow"><span class="dot"></span> متاح لمشاريع فريلانس وشغل عن بُعد</span>
+          <h1>أحمد ربيع <span class="grad">حسن</span></h1>
+          <p class="hero-sub">مونتير ومنتج فيديو بالذكاء الاصطناعي · طالب هندسة اتصالات</p>
+          <p class="lead">بعمل الفيديو من الفكرة للنسخة النهائية: سيناريو، مشاهد بالذكاء الاصطناعي، تعليق صوتي، دبلجة، ومونتاج. اللقطات اللي تحت من فيلم أنيميشن طويل شغال عليه.</p>
+          <div class="btns">
+            <a class="btn btn-primary" href="#work">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 5h16v14H4z"/><path d="M4 10h16M9 10v9"/></svg>
+              شوف شغلي
+            </a>
+            <a class="btn btn-ghost" href="#contact">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>
+              تواصل معايا
+            </a>
+            <a class="btn btn-ghost" href="https://www.youtube.com/@ahmedrabeax" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.7 2.7 0 0 0-1.9-1.9C18 4.8 12 4.8 12 4.8s-6 0-7.7.5A2.7 2.7 0 0 0 2.4 7.2 28 28 0 0 0 2 12a28 28 0 0 0 .4 4.8 2.7 2.7 0 0 0 1.9 1.9c1.7.5 7.7.5 7.7.5s6 0 7.7-.5a2.7 2.7 0 0 0 1.9-1.9A28 28 0 0 0 22 12a28 28 0 0 0-.4-4.8ZM10 15.2V8.8L15.5 12 10 15.2Z"/></svg>
+              القناة على يوتيوب
+            </a>
+          </div>
+          <div class="stats">
+            <div class="stat" style="--a:var(--gold)"><b>68 ألف+</b><span>مشترك في القناة</span></div>
+            <div class="stat" style="--a:var(--ember)"><b>31 مليون+</b><span>مشاهدة</span></div>
+            <div class="stat" style="--a:var(--violet)"><b>180 لقطة</b><span>فيلم تحت التنفيذ</span></div>
+            <div class="stat" style="--a:var(--teal)"><b>3 لغات</b><span>دبلجة</span></div>
+          </div>
+        </div>
+        <div class="hero-art reveal">
+          <span class="glow g1"></span><span class="glow g2"></span>
+          <figure class="frame" style="margin:0">
+            <img src="shot-120.jpg" alt="معبد منحوت في الجبل تحت القمر ونور طالع من باب المعبد" width="1600" height="1000">
+            <span class="badge"><b>من الفيلم</b> · سرقة مقابر الفراعنة</span>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">نبذة</span>
+        <h2 class="sec-title">الفيديو والهندسة، <em>في نفس الوقت</em></h2>
+      </div>
+      <div class="about">
+        <div class="reveal">
+          <p>طالب هندسة اتصالات في أكاديمية المنصورة، في السنة الرابعة، والتخرج المتوقع 2027. مهتم بالشبكات والأمن السيبراني، وحاصل على شهادة CCNA وأساسيات الأمن السيبراني، وبشتغل على مشاريع عملية بـ Cisco Packet Tracer.</p>
+          <p>وبجانب الدراسة بصنع فيديو بشكل احترافي: بكتب السيناريو، بأولّد المشاهد بالذكاء الاصطناعي، بأعمل التعليق الصوتي والدبلجة، وبوصل بالمونتاج النهائي. عندي قناة عربية في العلوم والتاريخ اسمها <b>Ahmed Rabea X | احمد ربيع</b> بأكتر من 68 ألف مشترك و31 مليون مشاهدة، وشغال على أول فيلم أنيميشن طويل.</p>
+          <p>وبشتغل مع عملاء كمونتير ومصمم: مونتاج يوتيوب وريلز وإعلانات، أفلام أنيميشن، مشاهد سينمائية بالـ AI، سيناريو وتعليق صوتي، دبلجة وترجمة، وهوية بصرية بسيطة. الشغل كله بيتم بالعربي والإنجليزي.</p>
+        </div>
+        <aside class="facts reveal">
+          <h4>على السريع</h4>
+          <div class="fact"><span>الموقع</span><b>المنصورة، مصر</b></div>
+          <div class="fact"><span>الدراسة</span><b>هندسة اتصالات — أكاديمية المنصورة</b></div>
+          <div class="fact"><span>التخرج المتوقع</span><b>2027</b></div>
+          <div class="fact"><span>الشهادات</span><b>CCNA · أساسيات الأمن السيبراني</b></div>
+          <div class="fact"><span>اللغات</span><b>عربي (أساسي) · إنجليزي (جيد)</b></div>
+          <div class="fact"><span>الشغل</span><b>مونتير ومنتج فيديو فريلانس</b></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <section id="work">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">أعمال</span>
+        <h2 class="sec-title">فيلم أنيميشن طويل <em>تحت التنفيذ</em></h2>
+        <p class="sec-desc">قصة وقائمة 180 لقطة، باستايل رسم ولوحة ألوان ثابتة عشان الشخصيات تفضل متسقة في كل مشهد. القصة والمشاهد والتوليد والمونتاج من شغلي.</p>
+      </div>
+      <div class="gallery">
+        <figure class="feature reveal" style="margin:0">
+          <img src="shot-120.jpg" alt="معبد في الجبل تحت القمر" width="1600" height="900">
+          <figcaption>من الفيلم: معبد في الجبل تحت القمر.</figcaption>
+        </figure>
+        <div class="thumbs">
+          <figure class="thumb reveal" style="margin:0">
+            <img src="shot-100.jpg" alt="ولدان في مقبرة قديمة، واحد شايل شعلة والتاني ماسك بردية" width="1600" height="900">
+            <figcaption>ولدان في مقبرة قديمة.</figcaption>
+          </figure>
+          <figure class="thumb reveal" style="margin:0">
+            <img src="shot-115.jpg" alt="راجل قوي وولد بيسحبوا حجر ضخم بحبل قدام معبد في الصخر" width="1600" height="900">
+            <figcaption>سحب حجر المعبد.</figcaption>
+          </figure>
+          <figure class="thumb reveal" style="margin:0">
+            <img src="shot-095.jpg" alt="راجل واقف قدام باب مقفول بحبل وختم وماسك شعلة صغيرة" width="1600" height="900">
+            <figcaption>الباب المختوم.</figcaption>
+          </figure>
+        </div>
+      </div>
+      <p class="note">لقطات من فيلم «سرقة مقابر الفراعنة» — تحت التنفيذ، بتاريخ 27 نوفمبر 2026.</p>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">خدمات</span>
+        <h2 class="sec-title">اللي بقدمه <em>للعملاء</em></h2>
+      </div>
+      <div class="grid grid-3">
+        <article class="card reveal" style="--a:var(--ember)">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M3 6h11v12H3z"/><path d="m14 10 7-4v12l-7-4"/></svg></div>
+          <h3>مونتاج فيديو</h3>
+          <p>يوتيوب وريلز وإعلانات: إيقاع، تصحيح ألوان، صوت، وتسليم بالصيغة اللي محتاجها.</p>
+        </article>
+        <article class="card reveal" style="--a:var(--violet)">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M7 8h4M7 12h7M9 18v2h6v-2"/></svg></div>
+          <h3>أفلام وفيديوهات أنيميشن</h3>
+          <p>من الفكرة للنسخة النهائية: قصة، لقطات، حركة، ومونتاج.</p>
+        </article>
+        <article class="card reveal" style="--a:var(--teal)">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M6 6l2 2M16 16l2 2M18 6l-2 2M8 16l-2 2"/><circle cx="12" cy="12" r="3.2"/></svg></div>
+          <h3>مشاهد سينمائية بالذكاء الاصطناعي</h3>
+          <p>صور ومشاهد بشخصيات ثابتة وستايل موحّد على طول المشروع.</p>
+        </article>
+        <article class="card reveal" style="--a:var(--gold)">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 20V8m0 12h16"/><path d="M8 20V12m4 8V6m4 14v-6"/></svg></div>
+          <h3>سيناريو وتعليق صوتي</h3>
+          <p>كتابة بالعربي والإنجليزي، وتعليق صوتي مناسب للمحتوى.</p>
+        </article>
+        <article class="card reveal" style="--a:var(--rose)">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 5h16v14H4z"/><path d="M4 9h16"/><path d="M8 13h8M8 16h5"/></svg></div>
+          <h3>دبلجة وترجمة</h3>
+          <p>أكتر من لغة، مع ملف ترجمة SRT جاهز للرفع.</p>
+        </article>
+        <article class="card reveal" style="--a:var(--sky)">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 3l2.4 5.1 5.6.7-4.1 3.9 1 5.5L12 15.6 7.1 18.2l1-5.5L4 8.8l5.6-.7L12 3Z"/></svg></div>
+          <h3>تصميم جرافيك</h3>
+          <p>لوجو، بوسترات، سوشيال ميديا، وصور مصغرة بتشد النظر.</p>
+        </article>
+        <article class="card reveal" style="--a:var(--gold)">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v5"/></svg></div>
+          <h3>عروض وصفحات ويب</h3>
+          <p>عروض تقديمية وتقارير وصفحات ويب بسيطة وسريعة.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <section id="experience">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">خبرات</span>
+        <h2 class="sec-title">اللي عملته <em>فعلاً</em></h2>
+      </div>
+      <div class="tl">
+        <div class="tl-item reveal" style="--a:var(--ember)">
+          <div class="meta">مستمر</div>
+          <h3>صانع محتوى على يوتيوب</h3>
+          <div class="org">Ahmed Rabea X | احمد ربيع — قناة عربية في العلوم والتاريخ</div>
+          <ul>
+            <li>أكتر من 68 ألف مشترك و31 مليون مشاهدة.</li>
+            <li>بكتب وأمنتج وأصمم الصور المصغرة والترجمة، وأنشر كل فيديو بنفسي.</li>
+            <li>أسلوب «ماذا لو»: سؤال واحد بيفتح الفيديو، وصورة مصغرة قوية.</li>
+          </ul>
+        </div>
+        <div class="tl-item reveal" style="--a:var(--violet)">
+          <div class="meta">تحت التنفيذ</div>
+          <h3>فيلم أنيميشن طويل — كاتب ومخرج ومونتير</h3>
+          <div class="org">سرقة مقابر الفراعنة · فيلم قصصي عن سرقة مقابر الملوك</div>
+          <ul>
+            <li>قصة وقائمة 180 لقطة باستايل رسم ولوحة ألوان ثابتة.</li>
+            <li>توليد المشاهد والحركة، اختيار الأصوات، والدبلجة بثلاث لغات.</li>
+            <li>المونتاج النهائي وملفات الترجمة لكل لغة.</li>
+          </ul>
+        </div>
+        <div class="tl-item reveal" style="--a:var(--teal)">
+          <div class="meta">مستمر</div>
+          <h3>مونتير ومصمم فريلانس</h3>
+          <div class="org">عملاء في مصر وخارجها</div>
+          <ul>
+            <li>مونتاج فيديو ليوتيوب والريلز والإعلانات.</li>
+            <li>أفلام وفيديوهات أنيميشن من الفكرة للنسخة النهائية.</li>
+            <li>صور ومشاهد سينمائية بالذكاء الاصطناعي بشخصيات ثابتة.</li>
+            <li>سيناريو وتعليق صوتي بالعربي والإنجليزي، ودبلجة وترجمة مع SRT.</li>
+            <li>لوجو، بوسترات، سوشيال ميديا، صور مصغرة، عروض وصفحات ويب بسيطة.</li>
+          </ul>
+        </div>
+        <div class="tl-item reveal" style="--a:var(--gold)">
+          <div class="meta">2023 — 2027 (متوقع)</div>
+          <h3>طالب هندسة اتصالات</h3>
+          <div class="org">أكاديمية المنصورة — بكالوريوس هندسة اتصالات</div>
+          <p>شبكات، أمن سيبراني، ومشاريع عملية على Cisco Packet Tracer.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">مهارات</span>
+        <h2 class="sec-title">اللي <em>بشتغل بيه</em></h2>
+      </div>
+      <div class="grid grid-3">
+        <article class="card reveal skillbox" style="--a:var(--sky)">
+          <h4>الشبكات</h4>
+          <div class="sub">CCNA fundamentals</div>
+          <div class="chips">
+            <span class="chip">TCP/IP</span><span class="chip">IPv4 &amp; IPv6</span><span class="chip">Routing &amp; Switching</span>
+            <span class="chip">VLANs</span><span class="chip">Subnetting</span><span class="chip">Network Troubleshooting</span>
+          </div>
+        </article>
+        <article class="card reveal skillbox" style="--a:var(--teal)">
+          <h4>الأمن السيبراني</h4>
+          <div class="sub">Security fundamentals</div>
+          <div class="chips">
+            <span class="chip">Network Security Basics</span><span class="chip">Risk Awareness</span><span class="chip">Security Best Practices</span>
+          </div>
+        </article>
+        <article class="card reveal skillbox" style="--a:var(--violet)">
+          <h4>البرامج والأدوات</h4>
+          <div class="sub">Software &amp; tools</div>
+          <div class="chips">
+            <span class="chip">Cisco Packet Tracer</span><span class="chip">Network Simulation Tools</span><span class="chip">Microsoft Office</span>
+            <span class="chip">Wondershare Filmora</span><span class="chip">Canva</span><span class="chip">AI Productivity Tools</span>
+          </div>
+        </article>
+      </div>
+      <div class="chips reveal" style="margin-top:16px">
+        <span class="chip">مونتاج فيديو</span><span class="chip">تصميم جرافيك</span><span class="chip">صناعة محتوى</span>
+        <span class="chip">تطوير مشاريع بالـ AI</span><span class="chip">كتابة سيناريو</span><span class="chip">دبلجة وترجمة</span>
+      </div>
+
+      <div class="grid grid-2" style="margin-top:28px">
+        <article class="card reveal" style="--a:var(--ember)">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="6" r="2.5"/><circle cx="6" cy="17" r="2.5"/><circle cx="18" cy="17" r="2.5"/><path d="M12 8.5V12m0 0-4.6 3M12 12l4.6 3"/></svg></div>
+          <h3>مشروع أكاديمي: تصميم شبكة</h3>
+          <p>تصميم وإعداد شبكة صغيرة لمؤسسة على Cisco Packet Tracer، بما فيها VLANs وإعداد الراوتينج وحل مشاكل الشبكة.</p>
+        </article>
+        <article class="card reveal" style="--a:var(--teal)">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 3l7 3v6c0 4.2-2.9 7.4-7 9-4.1-1.6-7-4.8-7-9V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <h3>مشروع أكاديمي: معمل أمن سيبراني</h3>
+          <p>تقييمات أمنية أساسية وتمارين مراقبة شبكة، كجزء من تدريب الأمن السيبراني.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact reveal">
+        <div>
+          <h2>خلينا نشتغل <span class="grad">مع بعض</span></h2>
+          <p class="sec-desc">ابعت فكرة المشروع والمدة، وهرد عليك بالسعر والوقت قبل ما نبدأ.</p>
+          <p class="price">السعر لكل مشروع حسب المطلوب والمدة. مفيش أسعار ثابتة على الصفحة.</p>
+        </div>
+        <div>
+          <div class="cline">
+            <span class="ico" style="--a:var(--ember)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg></span>
+            <div><small>الإيميل</small><a href="mailto:ahmedrabea20030gjb@gmail.com"><bdi dir="ltr">ahmedrabea20030gjb@gmail.com</bdi></a></div>
+          </div>
+          <div class="cline">
+            <span class="ico" style="--a:var(--teal)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M6 3h3l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2.2 2A16 16 0 0 1 4 5.2 2 2 0 0 1 6 3Z"/></svg></span>
+            <div><small>الموبايل / واتساب</small><a href="tel:+201503995998"><bdi dir="ltr">+20 150 399 5998</bdi></a></div>
+          </div>
+          <div class="cline">
+            <span class="ico" style="--a:var(--rose)"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.7 2.7 0 0 0-1.9-1.9C18 4.8 12 4.8 12 4.8s-6 0-7.7.5A2.7 2.7 0 0 0 2.4 7.2 28 28 0 0 0 2 12a28 28 0 0 0 .4 4.8 2.7 2.7 0 0 0 1.9 1.9c1.7.5 7.7.5 7.7.5s6 0 7.7-.5a2.7 2.7 0 0 0 1.9-1.9A28 28 0 0 0 22 12a28 28 0 0 0-.4-4.8ZM10 15.2V8.8L15.5 12 10 15.2Z"/></svg></span>
+            <div><small>القناة</small><a href="https://www.youtube.com/@ahmedrabeax" target="_blank" rel="noopener">Ahmed Rabea X | احمد ربيع</a></div>
+          </div>
+          <div class="cline">
+            <span class="ico" style="--a:var(--gold)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+            <div><small>المكان</small><span>المنصورة، مصر — بشتغل عن بُعد</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="en" class="en">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">For clients outside Egypt</span>
+        <h2 class="sec-title">Video, animation and AI scenes</h2>
+        <p class="sec-desc">I'm a video editor and AI video producer based in Mansoura, Egypt, working in Arabic and English.</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card reveal" style="--a:var(--ember)">
+          <h3>What I do</h3>
+          <ul>
+            <li>Video editing for YouTube, reels and ads</li>
+            <li>Animated films and story videos, idea to final cut</li>
+            <li>AI cinematic images and scenes with consistent characters</li>
+            <li>Scriptwriting and voiceover in Arabic and English</li>
+            <li>Dubbing and translation with SRT subtitles</li>
+            <li>Logos, posters, social posts, thumbnails, decks and simple web pages</li>
+          </ul>
+        </article>
+        <article class="card reveal" style="--a:var(--violet)">
+          <h3>Track record</h3>
+          <ul>
+            <li>YouTube channel Ahmed Rabea X | احمد ربيع: 68K+ subscribers, 31M+ views</li>
+            <li>First animated feature in production: story, 180-shot list, three dub languages</li>
+            <li>Telecommunications engineering student at Mansoura College Academy, expected 2027</li>
+            <li>CCNA and Cyber Security Fundamentals certified</li>
+          </ul>
+          <p style="margin-top:14px">Tell me what you need and I'll send a quote and a delivery date before we start.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>© 2026 أحمد ربيع حسن — كل الحقوق محفوظة.</div>
+    <div>
+      <a href="https://www.youtube.com/@ahmedrabeax" target="_blank" rel="noopener">YouTube</a> ·
+      <a href="mailto:ahmedrabea20030gjb@gmail.com">Email</a> ·
+      <a href="#top">فوق</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var els = document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){ els.forEach(function(e){e.classList.add('in')}); return; }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+    });
+  },{rootMargin:'0px 0px -8% 0px',threshold:.06});
+  els.forEach(function(e){ io.observe(e); });
+})();
+</script>
+</body>
+</html>
