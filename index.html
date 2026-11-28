@@ -131,32 +131,32 @@ section{padding:54px 0;scroll-margin-top:84px}
 
 /* gallery */
 .gallery{display:grid;gap:12px}
-@media(min-width:860px){.gallery{grid-template-columns:1.4fr .6fr;align-items:start}}
 .feature{position:relative;border-radius:24px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 70px -40px #000}
-.feature img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .6s}
+.feature img{width:100%;aspect-ratio:21/9;object-fit:cover;transition:transform .6s}
 .feature:hover img{transform:scale(1.03)}
 .feature figcaption{position:absolute;inset-inline:0;bottom:0;padding:26px 18px 14px;font-size:12.5px;color:#E8E2D7;
   background:linear-gradient(180deg,transparent,rgba(7,10,20,.85))}
 .thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-@media(min-width:860px){.thumbs{grid-template-columns:1fr}}
 .thumb{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
 .thumb img{width:100%;aspect-ratio:16/10;object-fit:cover}
 .thumb figcaption{position:absolute;inset-inline:0;bottom:0;padding:18px 10px 8px;font-size:11px;line-height:1.45;color:#E4DED3;
   background:linear-gradient(180deg,transparent,rgba(7,10,20,.9))}
 .note{font-size:12.5px;color:#8E97AF;margin-top:12px}
 
-/* timeline */
-.tl{border-inline-start:1px solid var(--line);margin-inline-start:7px;padding-inline-start:0}
-.tl-item{position:relative;padding:0 22px 26px 0;padding-inline-start:22px}
-.tl-item:last-child{padding-bottom:0}
-.tl-item::before{content:"";position:absolute;inset-inline-start:-5px;top:7px;width:9px;height:9px;border-radius:50%;
-  background:var(--a,var(--ember));box-shadow:0 0 0 4px rgba(255,255,255,.05)}
-.tl-item .meta{font-size:12px;color:var(--gold);font-weight:600;margin-bottom:3px}
-.tl-item h3{font-size:16.5px}
-.tl-item .org{font-size:12.5px;color:var(--muted);margin-top:2px}
-.tl-item p{color:var(--muted);font-size:13.5px;margin-top:7px}
-.tl-item ul{margin:8px 0 0;padding-inline-start:17px;color:var(--muted);font-size:13.5px}
-.tl-item li{margin-bottom:4px}
+/* experience */
+.exp{display:grid;gap:12px}
+@media(min-width:760px){.exp{grid-template-columns:1fr 1fr}}
+.exp-card .meta{display:inline-block;font-size:11.5px;font-weight:600;color:var(--a,var(--gold));
+  background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);border-radius:999px;padding:3px 10px;margin-bottom:10px}
+.exp-card h3{font-size:17px}
+.exp-card .org{font-size:12.5px;color:var(--muted);margin-top:4px}
+.exp-card ul{margin:10px 0 0;padding-inline-start:17px;color:var(--muted);font-size:13.5px;line-height:1.8}
+.exp-card li{margin-bottom:4px}
+.exp-card p{color:var(--muted);font-size:13.5px;margin-top:8px}
+.card.wide{grid-column:1/-1;display:flex;align-items:center;gap:16px}
+.card.wide .ico{margin:0;flex:none;width:46px;height:46px}
+@media(min-width:700px){.card.wide{grid-column:span 2}}
+@media(min-width:980px){.card.wide{grid-column:1/-1}}
 
 /* chips */
 .chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
@@ -177,8 +177,9 @@ section{padding:54px 0;scroll-margin-top:84px}
 .cline:last-child{border-bottom:0}
 .cline .ico{margin:0;width:36px;height:36px;border-radius:10px;flex:none}
 .cline small{display:block;font-size:11.5px;color:var(--muted)}
+.cline>div{text-align:start;min-width:0}
 .cline bdi{font-weight:500}
-.price{font-size:13px;color:var(--muted);margin-top:14px;padding:12px 14px;border:1px solid rgba(255,255,255,.08);border-radius:12px;background:rgba(0,0,0,.18)}
+.price{max-width:44ch;font-size:13px;color:var(--muted);margin-top:14px;padding:12px 14px;border:1px solid rgba(255,255,255,.08);border-radius:12px;background:rgba(0,0,0,.18)}
 
 /* english */
 .en{direction:ltr;text-align:left;font-family:Inter,"IBM Plex Sans Arabic",sans-serif}
@@ -355,10 +356,10 @@ footer{border-top:1px solid rgba(255,255,255,.07);padding:26px 0 34px;margin-top
           <h3>تصميم جرافيك</h3>
           <p>لوجو، بوسترات، سوشيال ميديا، وصور مصغرة بتشد النظر.</p>
         </article>
-        <article class="card reveal" style="--a:var(--gold)">
+        <article class="card wide reveal" style="--a:var(--gold)">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v5"/></svg></div>
-          <h3>عروض وصفحات ويب</h3>
-          <p>عروض تقديمية وتقارير وصفحات ويب بسيطة وسريعة.</p>
+          <div><h3>عروض تقديمية وصفحات ويب</h3>
+          <p>عروض تقديمية وتقارير وصفحات ويب بسيطة وسريعة، جاهزة للعرض أو للنشر.</p></div>
         </article>
       </div>
     </div>
@@ -372,9 +373,9 @@ footer{border-top:1px solid rgba(255,255,255,.07);padding:26px 0 34px;margin-top
         <span class="kicker">خبرات</span>
         <h2 class="sec-title">اللي عملته <em>فعلاً</em></h2>
       </div>
-      <div class="tl">
-        <div class="tl-item reveal" style="--a:var(--ember)">
-          <div class="meta">مستمر</div>
+      <div class="exp">
+        <article class="card exp-card reveal" style="--a:var(--ember)">
+          <span class="meta">مستمر</span>
           <h3>صانع محتوى على يوتيوب</h3>
           <div class="org">Ahmed Rabea X | احمد ربيع — قناة عربية في العلوم والتاريخ</div>
           <ul>
@@ -382,9 +383,9 @@ footer{border-top:1px solid rgba(255,255,255,.07);padding:26px 0 34px;margin-top
             <li>بكتب وأمنتج وأصمم الصور المصغرة والترجمة، وأنشر كل فيديو بنفسي.</li>
             <li>أسلوب «ماذا لو»: سؤال واحد بيفتح الفيديو، وصورة مصغرة قوية.</li>
           </ul>
-        </div>
-        <div class="tl-item reveal" style="--a:var(--violet)">
-          <div class="meta">تحت التنفيذ</div>
+        </article>
+        <article class="card exp-card reveal" style="--a:var(--violet)">
+          <span class="meta">تحت التنفيذ</span>
           <h3>فيلم أنيميشن طويل — كاتب ومخرج ومونتير</h3>
           <div class="org">سرقة مقابر الفراعنة · فيلم قصصي عن سرقة مقابر الملوك</div>
           <ul>
@@ -392,9 +393,9 @@ footer{border-top:1px solid rgba(255,255,255,.07);padding:26px 0 34px;margin-top
             <li>توليد المشاهد والحركة، اختيار الأصوات، والدبلجة بثلاث لغات.</li>
             <li>المونتاج النهائي وملفات الترجمة لكل لغة.</li>
           </ul>
-        </div>
-        <div class="tl-item reveal" style="--a:var(--teal)">
-          <div class="meta">مستمر</div>
+        </article>
+        <article class="card exp-card reveal" style="--a:var(--teal)">
+          <span class="meta">مستمر</span>
           <h3>مونتير ومصمم فريلانس</h3>
           <div class="org">عملاء في مصر وخارجها</div>
           <ul>
@@ -404,13 +405,13 @@ footer{border-top:1px solid rgba(255,255,255,.07);padding:26px 0 34px;margin-top
             <li>سيناريو وتعليق صوتي بالعربي والإنجليزي، ودبلجة وترجمة مع SRT.</li>
             <li>لوجو، بوسترات، سوشيال ميديا، صور مصغرة، عروض وصفحات ويب بسيطة.</li>
           </ul>
-        </div>
-        <div class="tl-item reveal" style="--a:var(--gold)">
-          <div class="meta">2023 — 2027 (متوقع)</div>
+        </article>
+        <article class="card exp-card reveal" style="--a:var(--gold)">
+          <span class="meta">2023 — 2027 (متوقع)</span>
           <h3>طالب هندسة اتصالات</h3>
           <div class="org">أكاديمية المنصورة — بكالوريوس هندسة اتصالات</div>
           <p>شبكات، أمن سيبراني، ومشاريع عملية على Cisco Packet Tracer.</p>
-        </div>
+        </article>
       </div>
     </div>
   </section>
@@ -488,6 +489,10 @@ footer{border-top:1px solid rgba(255,255,255,.07);padding:26px 0 34px;margin-top
           <div class="cline">
             <span class="ico" style="--a:var(--rose)"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.7 2.7 0 0 0-1.9-1.9C18 4.8 12 4.8 12 4.8s-6 0-7.7.5A2.7 2.7 0 0 0 2.4 7.2 28 28 0 0 0 2 12a28 28 0 0 0 .4 4.8 2.7 2.7 0 0 0 1.9 1.9c1.7.5 7.7.5 7.7.5s6 0 7.7-.5a2.7 2.7 0 0 0 1.9-1.9A28 28 0 0 0 22 12a28 28 0 0 0-.4-4.8ZM10 15.2V8.8L15.5 12 10 15.2Z"/></svg></span>
             <div><small>القناة</small><a href="https://www.youtube.com/@ahmedrabeax" target="_blank" rel="noopener">Ahmed Rabea X | احمد ربيع</a></div>
+          </div>
+          <div class="cline">
+            <span class="ico" style="--a:var(--violet)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.4"/><circle cx="17" cy="7" r="1"/></svg></span>
+            <div><small>إنستجرام</small><a href="https://www.instagram.com/ahmedrabeax.1" target="_blank" rel="noopener"><bdi dir="ltr">@ahmedrabeax.1</bdi></a></div>
           </div>
           <div class="cline">
             <span class="ico" style="--a:var(--gold)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
